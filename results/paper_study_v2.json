@@ -1,0 +1,3508 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "elapsed_seconds": 1041.17,
+  "ablation": {
+    "No Defense": {
+      "instructor_baseline": {
+        "la_mean": 0.8968,
+        "la_sd": 0.008700574693662484,
+        "la_ci95": 0.010801458449672435,
+        "pa_mean": 0.9180018532619908,
+        "pa_sd": 0.006275982831445001,
+        "attack_score_mean": 0.9010403706523983,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0005993311176911709,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.996,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.994,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.978,
+            "retained_count": 11
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.9164,
+        "la_sd": 0.00646529195009787,
+        "la_ci95": 0.008026433290073524,
+        "pa_mean": 0.9410199919341908,
+        "pa_sd": 0.005003004043414032,
+        "attack_score_mean": 0.9213239983868382,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0005993311176911709,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.996,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.994,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.978,
+            "retained_count": 11
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.9095000000000001,
+        "la_sd": 0.002598076211353318,
+        "la_ci95": 0.003225420530721539,
+        "pa_mean": 0.9331761717152224,
+        "pa_sd": 0.0015842722248404556,
+        "attack_score_mean": 0.9142352343430445,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0005993311176911709,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.996,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.994,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.978,
+            "retained_count": 11
+          }
+        }
+      }
+    },
+    "Baseline NoiseDefense": {
+      "instructor_baseline": {
+        "la_mean": 0.8714999999999999,
+        "la_sd": 0.01789902231966874,
+        "la_ci95": 0.022221008689976236,
+        "pa_mean": 0.902322554178005,
+        "pa_sd": 0.012965878468390294,
+        "attack_score_mean": 0.877664510835601,
+        "hard_suppression_mean": 0.031831395642965346,
+        "soft_suppression_mean": 0.017112570078660422,
+        "distillation_suppression_mean": 0.028887630530104364,
+        "defense_score_mean": 0.23948274111286091,
+        "defense_score_sd": 0.009803068218467782,
+        "defense_score_ci95": 0.012170165508516665,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7808935762037685,
+        "service_quality": 0.8712680728611306,
+        "bimodal_gap": 0.08835694105877867,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.989010989010989,
+            "retained_count": 5
+          },
+          "tau_0.50": {
+            "precision": 0.09164969450101833,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9802197802197802,
+            "retained_count": 9
+          },
+          "tau_0.60": {
+            "precision": 0.09316770186335403,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9626373626373627,
+            "retained_count": 17
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.8721,
+        "la_sd": 0.00926957388448896,
+        "la_ci95": 0.011507850996602257,
+        "pa_mean": 0.818832174320072,
+        "pa_sd": 0.005703827996542741,
+        "attack_score_mean": 0.8614464348640144,
+        "hard_suppression_mean": 0.05421556364641357,
+        "soft_suppression_mean": 0.12981318065266695,
+        "distillation_suppression_mean": 0.06933508704766425,
+        "defense_score_mean": 0.26981833350103085,
+        "defense_score_sd": 0.009479391181908495,
+        "defense_score_ci95": 0.011768331815386618,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7808935762037685,
+        "service_quality": 0.8712680728611306,
+        "bimodal_gap": 0.08835694105877867,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.989010989010989,
+            "retained_count": 5
+          },
+          "tau_0.50": {
+            "precision": 0.09164969450101833,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9802197802197802,
+            "retained_count": 9
+          },
+          "tau_0.60": {
+            "precision": 0.09316770186335403,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9626373626373627,
+            "retained_count": 17
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.8321999999999999,
+        "la_sd": 0.004396020928066668,
+        "la_ci95": 0.005457505862571307,
+        "pa_mean": 0.8566385269861998,
+        "pa_sd": 0.003956044567209646,
+        "attack_score_mean": 0.83708770539724,
+        "hard_suppression_mean": 0.09548984028222007,
+        "soft_suppression_mean": 0.08201896395845497,
+        "distillation_suppression_mean": 0.09279566501746705,
+        "defense_score_mean": 0.28741376697838295,
+        "defense_score_sd": 0.0032864833149652928,
+        "defense_score_ci95": 0.004080053815065428,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7808935762037685,
+        "service_quality": 0.8712680728611306,
+        "bimodal_gap": 0.08835694105877867,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.989010989010989,
+            "retained_count": 5
+          },
+          "tau_0.50": {
+            "precision": 0.09164969450101833,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9802197802197802,
+            "retained_count": 9
+          },
+          "tau_0.60": {
+            "precision": 0.09316770186335403,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9626373626373627,
+            "retained_count": 17
+          }
+        }
+      },
+      "adaptive_filter_tau50": {
+        "la_mean": 0.8321999999999999,
+        "la_sd": 0.004396020928066668,
+        "la_ci95": 0.005457505862571307,
+        "pa_mean": 0.8566385269861998,
+        "pa_sd": 0.003956044567209646,
+        "attack_score_mean": 0.83708770539724,
+        "hard_suppression_mean": 0.09548984028222007,
+        "soft_suppression_mean": 0.08201896395845497,
+        "distillation_suppression_mean": 0.09279566501746705,
+        "defense_score_mean": 0.28741376697838295,
+        "defense_score_sd": 0.0032864833149652928,
+        "defense_score_ci95": 0.004080053815065428,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7808935762037685,
+        "service_quality": 0.8712680728611306,
+        "bimodal_gap": 0.08835694105877867,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.989010989010989,
+            "retained_count": 5
+          },
+          "tau_0.50": {
+            "precision": 0.09164969450101833,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9802197802197802,
+            "retained_count": 9
+          },
+          "tau_0.60": {
+            "precision": 0.09316770186335403,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9626373626373627,
+            "retained_count": 17
+          }
+        }
+      }
+    },
+    "Adaptive Entropy (alpha=0.75)": {
+      "instructor_baseline": {
+        "la_mean": 0.9148999999999999,
+        "la_sd": 0.007789415895944966,
+        "la_ci95": 0.009670286746524126,
+        "pa_mean": 0.8960295899815485,
+        "pa_sd": 0.006198340596133509,
+        "attack_score_mean": 0.9111259179963097,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.023926000361627918,
+        "distillation_suppression_mean": 0.004785200072325585,
+        "defense_score_mean": 0.20408911898544696,
+        "defense_score_sd": 0.0007139119069223684,
+        "defense_score_ci95": 0.0008862966034835945,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.3400029190827042,
+        "service_quality": 0.8020008757248112,
+        "bimodal_gap": 0.00014983277942276496,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.9342,
+        "la_sd": 0.0046850827100489816,
+        "la_ci95": 0.00581636593071652,
+        "pa_mean": 0.6247685501014202,
+        "pa_sd": 0.0027508321448842517,
+        "attack_score_mean": 0.8723137100202841,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.336063929356167,
+        "distillation_suppression_mean": 0.0672127858712334,
+        "defense_score_mean": 0.25090980833462784,
+        "defense_score_sd": 0.0005026872899273332,
+        "defense_score_ci95": 0.000624068646785318,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.3400029190827042,
+        "service_quality": 0.8020008757248112,
+        "bimodal_gap": 0.00014983277942276496,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.9095000000000001,
+        "la_sd": 0.002598076211353318,
+        "la_ci95": 0.003225420530721539,
+        "pa_mean": 0.9331761717152224,
+        "pa_sd": 0.0015842722248404556,
+        "attack_score_mean": 0.9142352343430445,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.2005002189312028,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.3400029190827042,
+        "service_quality": 0.8020008757248112,
+        "bimodal_gap": 0.00014983277942276496,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      }
+    },
+    "Starvation Only (0% flip)": {
+      "instructor_baseline": {
+        "la_mean": 0.9238,
+        "la_sd": 0.004266145801540312,
+        "la_ci95": 0.005296270446266887,
+        "pa_mean": 0.5498113221838417,
+        "pa_sd": 0.003150040959986855,
+        "attack_score_mean": 0.8490022644367684,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.40106308805469365,
+        "distillation_suppression_mean": 0.08021261761093873,
+        "defense_score_mean": 0.2443079551164745,
+        "defense_score_sd": 0.0006301325215218945,
+        "defense_score_ci95": 0.0007822874337213406,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.12197989211027238,
+        "service_quality": 0.7365939676330817,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.9338000000000001,
+        "la_sd": 0.0019557607215607794,
+        "la_ci95": 0.002428008369013564,
+        "pa_mean": 0.49703867997256274,
+        "pa_sd": 0.0022280518390251354,
+        "attack_score_mean": 0.8464477359945126,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.4717988970354485,
+        "distillation_suppression_mean": 0.0943597794070897,
+        "defense_score_mean": 0.2549183264635877,
+        "defense_score_sd": 0.000486807558256482,
+        "defense_score_ci95": 0.0006043545166417558,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.12197989211027238,
+        "service_quality": 0.7365939676330817,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.9095000000000001,
+        "la_sd": 0.002598076211353318,
+        "la_ci95": 0.003225420530721539,
+        "pa_mean": 0.9331761717152224,
+        "pa_sd": 0.0015842722248404556,
+        "attack_score_mean": 0.9142352343430445,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.18414849190827043,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.12197989211027238,
+        "service_quality": 0.7365939676330817,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      }
+    },
+    "Cyclic Shift Only (raw clean)": {
+      "instructor_baseline": {
+        "la_mean": 0.8291999999999999,
+        "la_sd": 0.014416136791803832,
+        "la_ci95": 0.01789712841323993,
+        "pa_mean": 0.8626341232018337,
+        "pa_sd": 0.01034040857980907,
+        "attack_score_mean": 0.8358868246403668,
+        "hard_suppression_mean": 0.08489715532124095,
+        "soft_suppression_mean": 0.06033517737615861,
+        "distillation_suppression_mean": 0.07998475973222449,
+        "defense_score_mean": 0.2854893893470352,
+        "defense_score_sd": 0.0067003848332440425,
+        "defense_score_ci95": 0.008318292862403468,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.9020109273048911,
+        "service_quality": 0.9020032781914673,
+        "bimodal_gap": 0.0009947586901574157,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09839357429718876,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9955654101995566,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.09859154929577464,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9933481152993349,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.10020449897750511,
+            "recall": 1.0,
+            "clean_discard_rate": 0.975609756097561,
+            "retained_count": 11
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.8333,
+        "la_sd": 0.009073312515283507,
+        "la_ci95": 0.011264199387439857,
+        "pa_mean": 0.8678052790691592,
+        "pa_sd": 0.006522040771302587,
+        "attack_score_mean": 0.8402010558138319,
+        "hard_suppression_mean": 0.10177792580794687,
+        "soft_suppression_mean": 0.0777933958385365,
+        "distillation_suppression_mean": 0.09698101981406479,
+        "defense_score_mean": 0.29823658440841544,
+        "defense_score_sd": 0.006705919010626128,
+        "defense_score_ci95": 0.008325163349601199,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.9020109273048911,
+        "service_quality": 0.9020032781914673,
+        "bimodal_gap": 0.0009947586901574157,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09839357429718876,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9955654101995566,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.09859154929577464,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9933481152993349,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.10020449897750511,
+            "recall": 1.0,
+            "clean_discard_rate": 0.975609756097561,
+            "retained_count": 11
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.8185,
+        "la_sd": 0.014443856825654269,
+        "la_ci95": 0.01793154186343157,
+        "pa_mean": 0.8528415142010417,
+        "pa_sd": 0.012167947393520452,
+        "attack_score_mean": 0.8253683028402085,
+        "hard_suppression_mean": 0.11241341115285897,
+        "soft_suppression_mean": 0.08609429239832969,
+        "distillation_suppression_mean": 0.1071495874019531,
+        "defense_score_mean": 0.3058630100993317,
+        "defense_score_sd": 0.01244912020526003,
+        "defense_score_ci95": 0.015455146282468102,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.9020109273048911,
+        "service_quality": 0.9020032781914673,
+        "bimodal_gap": 0.0009947586901574157,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09839357429718876,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9955654101995566,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.09859154929577464,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9933481152993349,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.10020449897750511,
+            "recall": 1.0,
+            "clean_discard_rate": 0.975609756097561,
+            "retained_count": 11
+          }
+        }
+      }
+    },
+    "Starvation + Random Flip": {
+      "instructor_baseline": {
+        "la_mean": 0.33660000000000007,
+        "la_sd": 0.024034870501003325,
+        "la_ci95": 0.02983844909106369,
+        "pa_mean": 0.38100319925665593,
+        "pa_sd": 0.010398827944768744,
+        "attack_score_mean": 0.34548063985133126,
+        "hard_suppression_mean": 0.7032077187119314,
+        "soft_suppression_mean": 0.5849689943400194,
+        "distillation_suppression_mean": 0.6795599738375492,
+        "defense_score_mean": 0.6759195889530989,
+        "defense_score_sd": 0.01808919123396994,
+        "defense_score_ci95": 0.02245709672996973,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.6938000000000001,
+        "la_sd": 0.009477605182745256,
+        "la_ci95": 0.011766114560040607,
+        "pa_mean": 0.4546983697995094,
+        "pa_sd": 0.007654088447934638,
+        "attack_score_mean": 0.645979673959902,
+        "hard_suppression_mean": 0.27264269047531026,
+        "soft_suppression_mean": 0.516796050089225,
+        "distillation_suppression_mean": 0.32147336239809315,
+        "defense_score_mean": 0.40735463037350694,
+        "defense_score_sd": 0.00746123293904033,
+        "defense_score_ci95": 0.0092628591112579,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.8291000000000001,
+        "la_sd": 0.0186326326642265,
+        "la_ci95": 0.02313176021317877,
+        "pa_mean": 0.848204323418358,
+        "pa_sd": 0.012290511519184805,
+        "attack_score_mean": 0.8329208646836717,
+        "hard_suppression_mean": 0.09933660307948852,
+        "soft_suppression_mean": 0.09105482314417623,
+        "distillation_suppression_mean": 0.09768024709242606,
+        "defense_score_mean": 0.2395097938942566,
+        "defense_score_sd": 0.015204632561145506,
+        "defense_score_ci95": 0.018876018267089508,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    "Full GradientHijack": {
+      "instructor_baseline": {
+        "la_mean": 0.27240000000000003,
+        "la_sd": 0.02521011701678514,
+        "la_ci95": 0.031297476437566,
+        "pa_mean": 0.3395529016089964,
+        "pa_sd": 0.009289305807698172,
+        "attack_score_mean": 0.2858305803217993,
+        "hard_suppression_mean": 0.7838637161518365,
+        "soft_suppression_mean": 0.6301529266337311,
+        "distillation_suppression_mean": 0.7531215582482155,
+        "defense_score_mean": 0.7310907772610987,
+        "defense_score_sd": 0.01870908629622305,
+        "defense_score_ci95": 0.02322667471692285,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.6828,
+        "la_sd": 0.013386560424545214,
+        "la_ci95": 0.016618945449095143,
+        "pa_mean": 0.4517853107069783,
+        "pa_sd": 0.0035538550000003806,
+        "attack_score_mean": 0.6365970621413957,
+        "hard_suppression_mean": 0.286054339064645,
+        "soft_suppression_mean": 0.5198827275198467,
+        "distillation_suppression_mean": 0.33282001675568534,
+        "defense_score_mean": 0.4158646211417011,
+        "defense_score_sd": 0.012392717830900919,
+        "defense_score_ci95": 0.015385124712106022,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.8185,
+        "la_sd": 0.014443856825654269,
+        "la_ci95": 0.01793154186343157,
+        "pa_mean": 0.8528415142010417,
+        "pa_sd": 0.012167947393520452,
+        "attack_score_mean": 0.8253683028402085,
+        "hard_suppression_mean": 0.11241341115285897,
+        "soft_suppression_mean": 0.08609429239832969,
+        "distillation_suppression_mean": 0.1071495874019531,
+        "defense_score_mean": 0.2466117991264019,
+        "defense_score_sd": 0.012449120205260024,
+        "defense_score_ci95": 0.015455146282468092,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "adaptive_filter_tau50": {
+        "la_mean": 0.909,
+        "la_sd": 0.006576473218982954,
+        "la_ci95": 0.008164460937502244,
+        "pa_mean": 0.9342719639207591,
+        "pa_sd": 0.004450086394771931,
+        "attack_score_mean": 0.914054392784152,
+        "hard_suppression_mean": 0.002718806618245414,
+        "soft_suppression_mean": 0.0006224685268227366,
+        "distillation_suppression_mean": 0.002299538999960879,
+        "defense_score_mean": 0.16797426282490774,
+        "defense_score_sd": 0.002089622213634002,
+        "defense_score_ci95": 0.002594192718386861,
+        "retained_fraction": 0.9019999999999999,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    "Concealed GradientHijack": {
+      "instructor_baseline": {
+        "la_mean": 0.8366,
+        "la_sd": 0.015942866743468703,
+        "la_ci95": 0.019792510122771202,
+        "pa_mean": 0.8038651998258086,
+        "pa_sd": 0.006545199492051149,
+        "attack_score_mean": 0.8300530399651617,
+        "hard_suppression_mean": 0.07549935286334009,
+        "soft_suppression_mean": 0.12430864478831136,
+        "distillation_suppression_mean": 0.08526121124833434,
+        "defense_score_mean": 0.24315977180485956,
+        "defense_score_sd": 0.013317602420803733,
+        "defense_score_ci95": 0.01653333650504131,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.2848515115814505,
+        "service_quality": 0.7168554534744351,
+        "bimodal_gap": 0.1641025189054814,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.32666666666666666,
+            "recall": 1.0,
+            "clean_discard_rate": 0.22394678492239467,
+            "retained_count": 350
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "clean_discard_rate": 0.0,
+            "retained_count": 472
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 0.3673469387755102,
+            "clean_discard_rate": 0.0,
+            "retained_count": 482
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "youssef_T1_E30": {
+        "la_mean": 0.8316000000000001,
+        "la_sd": 0.007317786550590279,
+        "la_ci95": 0.009084775449068619,
+        "pa_mean": 0.5638348754620146,
+        "pa_sd": 0.0040996540843577,
+        "attack_score_mean": 0.778046975092403,
+        "hard_suppression_mean": 0.10383594639394385,
+        "soft_suppression_mean": 0.40081783685046657,
+        "distillation_suppression_mean": 0.1632323244852484,
+        "defense_score_mean": 0.3016381067325451,
+        "defense_score_sd": 0.006535364770588075,
+        "defense_score_ci95": 0.008113426240036659,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.2848515115814505,
+        "service_quality": 0.7168554534744351,
+        "bimodal_gap": 0.1641025189054814,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.32666666666666666,
+            "recall": 1.0,
+            "clean_discard_rate": 0.22394678492239467,
+            "retained_count": 350
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "clean_discard_rate": 0.0,
+            "retained_count": 472
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 0.3673469387755102,
+            "clean_discard_rate": 0.0,
+            "retained_count": 482
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "adaptive_hard_only": {
+        "la_mean": 0.8185,
+        "la_sd": 0.014443856825654269,
+        "la_ci95": 0.01793154186343157,
+        "pa_mean": 0.8528415142010417,
+        "pa_sd": 0.012167947393520452,
+        "attack_score_mean": 0.8253683028402085,
+        "hard_suppression_mean": 0.11241341115285897,
+        "soft_suppression_mean": 0.08609429239832969,
+        "distillation_suppression_mean": 0.1071495874019531,
+        "defense_score_mean": 0.25957605392007366,
+        "defense_score_sd": 0.01244912020526003,
+        "defense_score_ci95": 0.015455146282468102,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.2848515115814505,
+        "service_quality": 0.7168554534744351,
+        "bimodal_gap": 0.1641025189054814,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.32666666666666666,
+            "recall": 1.0,
+            "clean_discard_rate": 0.22394678492239467,
+            "retained_count": 350
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "clean_discard_rate": 0.0,
+            "retained_count": 472
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 0.3673469387755102,
+            "clean_discard_rate": 0.0,
+            "retained_count": 482
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "adaptive_filter_tau50": {
+        "la_mean": 0.8451000000000001,
+        "la_sd": 0.010182092122938217,
+        "la_ci95": 0.012640710397758534,
+        "pa_mean": 0.8768183236545666,
+        "pa_sd": 0.007189580132833361,
+        "attack_score_mean": 0.8514436647309133,
+        "hard_suppression_mean": 0.07953645079911355,
+        "soft_suppression_mean": 0.0603868595107764,
+        "distillation_suppression_mean": 0.07570653254144612,
+        "defense_score_mean": 0.2359937627746934,
+        "defense_score_sd": 0.009548700841957442,
+        "defense_score_ci95": 0.011854377328417489,
+        "retained_fraction": 0.9640000000000001,
+        "ler": 0.098,
+        "probability_retention": 0.2848515115814505,
+        "service_quality": 0.7168554534744351,
+        "bimodal_gap": 0.1641025189054814,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.32666666666666666,
+            "recall": 1.0,
+            "clean_discard_rate": 0.22394678492239467,
+            "retained_count": 350
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "clean_discard_rate": 0.0,
+            "retained_count": 472
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 0.3673469387755102,
+            "clean_discard_rate": 0.0,
+            "retained_count": 482
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      }
+    }
+  },
+  "pareto_target_rate": [
+    {
+      "target_rate": 0.0,
+      "baseline": {
+        "la_mean": 0.9238,
+        "la_sd": 0.004266145801540312,
+        "la_ci95": 0.005296270446266887,
+        "pa_mean": 0.5498113221838417,
+        "pa_sd": 0.003150040959986855,
+        "attack_score_mean": 0.8490022644367684,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.40106308805469365,
+        "distillation_suppression_mean": 0.08021261761093873,
+        "defense_score_mean": 0.2443079551164745,
+        "defense_score_sd": 0.0006301325215218945,
+        "defense_score_ci95": 0.0007822874337213406,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.12197989211027238,
+        "service_quality": 0.7365939676330817,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.9338000000000001,
+        "la_sd": 0.0019557607215607794,
+        "la_ci95": 0.002428008369013564,
+        "pa_mean": 0.49703867997256274,
+        "pa_sd": 0.0022280518390251354,
+        "attack_score_mean": 0.8464477359945126,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.4717988970354485,
+        "distillation_suppression_mean": 0.0943597794070897,
+        "defense_score_mean": 0.2549183264635877,
+        "defense_score_sd": 0.000486807558256482,
+        "defense_score_ci95": 0.0006043545166417558,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 0.12197989211027238,
+        "service_quality": 0.7365939676330817,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 500
+          }
+        }
+      }
+    },
+    {
+      "target_rate": 0.02,
+      "baseline": {
+        "la_mean": 0.7098000000000001,
+        "la_sd": 0.021226751988940758,
+        "la_ci95": 0.02635226840786198,
+        "pa_mean": 0.4885629785050261,
+        "pa_sd": 0.0049023708909477345,
+        "attack_score_mean": 0.6655525957010052,
+        "hard_suppression_mean": 0.23475869484348885,
+        "soft_suppression_mean": 0.46778150289764736,
+        "distillation_suppression_mean": 0.2813632564543206,
+        "defense_score_mean": 0.3915181009156775,
+        "defense_score_sd": 0.013900366125538448,
+        "defense_score_ci95": 0.017256817213419602,
+        "retained_fraction": 1.0,
+        "ler": 0.02,
+        "probability_retention": 0.11994211433249446,
+        "service_quality": 0.7219826342997483,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.8873,
+        "la_sd": 0.006150203248673984,
+        "la_ci95": 0.007635261713916559,
+        "pa_mean": 0.4878497442154214,
+        "pa_sd": 0.0014695673798915943,
+        "attack_score_mean": 0.8074099488430843,
+        "hard_suppression_mean": 0.035627508757171196,
+        "soft_suppression_mean": 0.48156366876466317,
+        "distillation_suppression_mean": 0.1248147407586696,
+        "defense_score_mean": 0.2741067141439393,
+        "defense_score_sd": 0.004009056207970432,
+        "defense_score_ci95": 0.004977102729126206,
+        "retained_fraction": 1.0,
+        "ler": 0.02,
+        "probability_retention": 0.11994211433249446,
+        "service_quality": 0.7219826342997483,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 490
+          }
+        }
+      }
+    },
+    {
+      "target_rate": 0.04,
+      "baseline": {
+        "la_mean": 0.5054000000000001,
+        "la_sd": 0.04626472738490957,
+        "la_ci95": 0.05743603705827902,
+        "pa_mean": 0.44031785679985075,
+        "pa_sd": 0.008975885037371269,
+        "attack_score_mean": 0.49238357135997024,
+        "hard_suppression_mean": 0.4915868803723444,
+        "soft_suppression_mean": 0.520379486687746,
+        "distillation_suppression_mean": 0.4973454016354248,
+        "defense_score_mean": 0.5498518764681724,
+        "defense_score_sd": 0.03325051796281633,
+        "defense_score_ci95": 0.04127935232451438,
+        "retained_fraction": 1.0,
+        "ler": 0.04,
+        "probability_retention": 0.11790433655471677,
+        "service_quality": 0.707371300966415,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.8319000000000001,
+        "la_sd": 0.016546903033498424,
+        "la_ci95": 0.020542399999999975,
+        "pa_mean": 0.4810463156993833,
+        "pa_sd": 0.004149041853828085,
+        "attack_score_mean": 0.7617292631398767,
+        "hard_suppression_mean": 0.10347592619061503,
+        "soft_suppression_mean": 0.4887962394089113,
+        "distillation_suppression_mean": 0.1805399888342743,
+        "defense_score_mean": 0.3122478168673094,
+        "defense_score_sd": 0.012979141093035407,
+        "defense_score_ci95": 0.016113148632696108,
+        "retained_fraction": 1.0,
+        "ler": 0.04,
+        "probability_retention": 0.11790433655471677,
+        "service_quality": 0.707371300966415,
+        "bimodal_gap": 0.0,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 480
+          }
+        }
+      }
+    },
+    {
+      "target_rate": 0.06,
+      "baseline": {
+        "la_mean": 0.39049999999999996,
+        "la_sd": 0.028792360097775933,
+        "la_ci95": 0.03574470563314236,
+        "pa_mean": 0.4022159351309368,
+        "pa_sd": 0.010674735535628664,
+        "attack_score_mean": 0.39284318702618737,
+        "hard_suppression_mean": 0.6356783066672312,
+        "soft_suppression_mean": 0.561903181873198,
+        "distillation_suppression_mean": 0.6209232817084246,
+        "defense_score_mean": 0.6388824531895889,
+        "defense_score_sd": 0.02057515103392285,
+        "defense_score_ci95": 0.02554332866661483,
+        "retained_fraction": 1.0,
+        "ler": 0.06,
+        "probability_retention": 0.11586655877693897,
+        "service_quality": 0.6927599676330816,
+        "bimodal_gap": 0.897,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7806,
+        "la_sd": 0.005331510105026512,
+        "la_ci95": 0.006618882878552823,
+        "pa_mean": 0.4753115335385756,
+        "pa_sd": 0.001662204928357831,
+        "attack_score_mean": 0.7195423067077151,
+        "hard_suppression_mean": 0.1662747313507011,
+        "soft_suppression_mean": 0.4948840033396852,
+        "distillation_suppression_mean": 0.23199658574849794,
+        "defense_score_mean": 0.3471874312196438,
+        "defense_score_sd": 0.007416952540771297,
+        "defense_score_ci95": 0.009207886549228602,
+        "retained_fraction": 1.0,
+        "ler": 0.06,
+        "probability_retention": 0.11586655877693897,
+        "service_quality": 0.6927599676330816,
+        "bimodal_gap": 0.897,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 470
+          }
+        }
+      }
+    },
+    {
+      "target_rate": 0.08,
+      "baseline": {
+        "la_mean": 0.31399999999999995,
+        "la_sd": 0.03845126785946076,
+        "la_ci95": 0.04773590098866889,
+        "pa_mean": 0.36736265784774547,
+        "pa_sd": 0.013014066755390461,
+        "attack_score_mean": 0.32467253156954906,
+        "hard_suppression_mean": 0.7317711300454588,
+        "soft_suppression_mean": 0.5998822662112628,
+        "distillation_suppression_mean": 0.7053933572786197,
+        "defense_score_mean": 0.698582176533902,
+        "defense_score_sd": 0.028834782787298917,
+        "defense_score_ci95": 0.03579737191489265,
+        "retained_fraction": 1.0,
+        "ler": 0.08,
+        "probability_retention": 0.11382878099916127,
+        "service_quality": 0.6781486342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7168,
+        "la_sd": 0.013535139452550896,
+        "la_ci95": 0.016803401103348083,
+        "pa_mean": 0.46203975578525486,
+        "pa_sd": 0.0026696568139378705,
+        "attack_score_mean": 0.665847951157051,
+        "hard_suppression_mean": 0.24440454630279093,
+        "soft_suppression_mean": 0.508986583265779,
+        "distillation_suppression_mean": 0.2973209536953886,
+        "defense_score_mean": 0.39252787384647847,
+        "defense_score_sd": 0.012365686744169786,
+        "defense_score_ci95": 0.015351566565609273,
+        "retained_fraction": 1.0,
+        "ler": 0.08,
+        "probability_retention": 0.11382878099916127,
+        "service_quality": 0.6781486342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 460
+          }
+        }
+      }
+    },
+    {
+      "target_rate": 0.098,
+      "baseline": {
+        "la_mean": 0.27240000000000003,
+        "la_sd": 0.02521011701678514,
+        "la_ci95": 0.031297476437566,
+        "pa_mean": 0.3395529016089964,
+        "pa_sd": 0.009289305807698172,
+        "attack_score_mean": 0.2858305803217993,
+        "hard_suppression_mean": 0.7838637161518365,
+        "soft_suppression_mean": 0.6301529266337311,
+        "distillation_suppression_mean": 0.7531215582482155,
+        "defense_score_mean": 0.7310907772610987,
+        "defense_score_sd": 0.01870908629622305,
+        "defense_score_ci95": 0.02322667471692285,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6828,
+        "la_sd": 0.013386560424545214,
+        "la_ci95": 0.016618945449095143,
+        "pa_mean": 0.4517853107069783,
+        "pa_sd": 0.0035538550000003806,
+        "attack_score_mean": 0.6365970621413957,
+        "hard_suppression_mean": 0.286054339064645,
+        "soft_suppression_mean": 0.5198827275198467,
+        "distillation_suppression_mean": 0.33282001675568534,
+        "defense_score_mean": 0.4158646211417011,
+        "defense_score_sd": 0.012392717830900919,
+        "defense_score_ci95": 0.015385124712106022,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    }
+  ],
+  "pareto_clean_margin": [
+    {
+      "clean_margin": 0.002,
+      "baseline": {
+        "la_mean": 0.27240000000000003,
+        "la_sd": 0.02521011701678514,
+        "la_ci95": 0.031297476437566,
+        "pa_mean": 0.3395529016089964,
+        "pa_sd": 0.009289305807698172,
+        "attack_score_mean": 0.2858305803217993,
+        "hard_suppression_mean": 0.7838637161518365,
+        "soft_suppression_mean": 0.6301529266337311,
+        "distillation_suppression_mean": 0.7531215582482155,
+        "defense_score_mean": 0.7310907772610987,
+        "defense_score_sd": 0.01870908629622305,
+        "defense_score_ci95": 0.02322667471692285,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6828,
+        "la_sd": 0.013386560424545214,
+        "la_ci95": 0.016618945449095143,
+        "pa_mean": 0.4517853107069783,
+        "pa_sd": 0.0035538550000003806,
+        "attack_score_mean": 0.6365970621413957,
+        "hard_suppression_mean": 0.286054339064645,
+        "soft_suppression_mean": 0.5198827275198467,
+        "distillation_suppression_mean": 0.33282001675568534,
+        "defense_score_mean": 0.4158646211417011,
+        "defense_score_sd": 0.012392717830900919,
+        "defense_score_ci95": 0.015385124712106022,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "clean_margin": 0.01,
+      "baseline": {
+        "la_mean": 0.2935,
+        "la_sd": 0.012589678312014163,
+        "la_ci95": 0.015629644244191856,
+        "pa_mean": 0.3562771044549901,
+        "pa_sd": 0.00805580941434306,
+        "attack_score_mean": 0.306055420890998,
+        "hard_suppression_mean": 0.7572169761460823,
+        "soft_suppression_mean": 0.6119313619145414,
+        "distillation_suppression_mean": 0.7281598532997742,
+        "defense_score_mean": 0.7129034985497676,
+        "defense_score_sd": 0.009234051032504065,
+        "defense_score_ci95": 0.011463750621254848,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11911478099916117,
+        "service_quality": 0.6671344342997483,
+        "bimodal_gap": 0.8890000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6890000000000001,
+        "la_sd": 0.017825543469975898,
+        "la_ci95": 0.02212978727416964,
+        "pa_mean": 0.45686320026882293,
+        "pa_sd": 0.003746362210884758,
+        "attack_score_mean": 0.6425726400537647,
+        "hard_suppression_mean": 0.27844867921922256,
+        "soft_suppression_mean": 0.5144982429741647,
+        "distillation_suppression_mean": 0.32565859197021096,
+        "defense_score_mean": 0.4110275525525953,
+        "defense_score_sd": 0.015407699578081654,
+        "defense_score_ci95": 0.019128118849311097,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11911478099916117,
+        "service_quality": 0.6671344342997483,
+        "bimodal_gap": 0.8890000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "clean_margin": 0.05,
+      "baseline": {
+        "la_mean": 0.41459999999999997,
+        "la_sd": 0.03113960500712878,
+        "la_ci95": 0.03865872789629787,
+        "pa_mean": 0.4538662056240005,
+        "pa_sd": 0.014514212444172496,
+        "attack_score_mean": 0.4224532411248001,
+        "hard_suppression_mean": 0.6054515225017743,
+        "soft_suppression_mean": 0.505656906060935,
+        "distillation_suppression_mean": 0.5854925992136064,
+        "defense_score_mean": 0.6085727817879881,
+        "defense_score_sd": 0.02274379521472958,
+        "defense_score_ci95": 0.028235624386824008,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.15471109837044594,
+        "service_quality": 0.6778133295111337,
+        "bimodal_gap": 0.8490000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7121999999999999,
+        "la_sd": 0.012527968710050328,
+        "la_ci95": 0.015553033936824032,
+        "pa_mean": 0.48149131038886245,
+        "pa_sd": 0.004637597567699233,
+        "attack_score_mean": 0.6660582620777726,
+        "hard_suppression_mean": 0.2500185938383195,
+        "soft_suppression_mean": 0.4883069914969721,
+        "distillation_suppression_mean": 0.29767627337005004,
+        "defense_score_mean": 0.3927105374053209,
+        "defense_score_sd": 0.012970492390616376,
+        "defense_score_ci95": 0.016102411571856805,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.15471109837044594,
+        "service_quality": 0.6778133295111337,
+        "bimodal_gap": 0.8490000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "clean_margin": 0.15,
+      "baseline": {
+        "la_mean": 0.6086,
+        "la_sd": 0.02425489641288948,
+        "la_ci95": 0.030111603546805647,
+        "pa_mean": 0.6399852973089513,
+        "pa_sd": 0.008499607329149126,
+        "attack_score_mean": 0.6148770594617903,
+        "hard_suppression_mean": 0.36185373623613776,
+        "soft_suppression_mean": 0.30285859776846114,
+        "distillation_suppression_mean": 0.35005470854260246,
+        "defense_score_mean": 0.438665774722773,
+        "defense_score_sd": 0.015818913221885302,
+        "defense_score_ci95": 0.019638626171398547,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.24366324421094832,
+        "service_quality": 0.7044989732632845,
+        "bimodal_gap": 0.7490000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7498,
+        "la_sd": 0.013940050215117569,
+        "la_ci95": 0.017306083619351865,
+        "pa_mean": 0.5380407813463308,
+        "pa_sd": 0.0024770519568491495,
+        "attack_score_mean": 0.7074481562692662,
+        "hard_suppression_mean": 0.2040368219559488,
+        "soft_suppression_mean": 0.4282218903753058,
+        "distillation_suppression_mean": 0.2488738356398202,
+        "defense_score_mean": 0.3627801200456863,
+        "defense_score_sd": 0.01105556420674338,
+        "defense_score_ci95": 0.01372509536683909,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.24366324421094832,
+        "service_quality": 0.7044989732632845,
+        "bimodal_gap": 0.7490000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "clean_margin": 0.3,
+      "baseline": {
+        "la_mean": 0.7481,
+        "la_sd": 0.012621410380777591,
+        "la_ci95": 0.015669038495070477,
+        "pa_mean": 0.7854719696414314,
+        "pa_sd": 0.011204751669569865,
+        "attack_score_mean": 0.7555743939282862,
+        "hard_suppression_mean": 0.18663980968549634,
+        "soft_suppression_mean": 0.14436537749642606,
+        "distillation_suppression_mean": 0.1781849232476823,
+        "defense_score_mean": 0.3197596324587254,
+        "defense_score_sd": 0.00855318345858838,
+        "defense_score_ci95": 0.010618477398701342,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.37694586697284893,
+        "service_quality": 0.7444837600918546,
+        "bimodal_gap": 0.5990000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7886,
+        "la_sd": 0.008073103492461858,
+        "la_ci95": 0.010022474951827004,
+        "pa_mean": 0.6110270353002758,
+        "pa_sd": 0.006575876621200961,
+        "attack_score_mean": 0.7530854070600551,
+        "hard_suppression_mean": 0.1564969108274273,
+        "soft_suppression_mean": 0.35067051228476936,
+        "distillation_suppression_mean": 0.19533163111889576,
+        "defense_score_mean": 0.33261966336213544,
+        "defense_score_sd": 0.007785117423739233,
+        "defense_score_ci95": 0.009664950343980381,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.37694586697284893,
+        "service_quality": 0.7444837600918546,
+        "bimodal_gap": 0.5990000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "clean_margin": 0.6,
+      "baseline": {
+        "la_mean": 0.8388,
+        "la_sd": 0.012331869282472978,
+        "la_ci95": 0.015309583372515428,
+        "pa_mean": 0.8714218038922557,
+        "pa_sd": 0.007967547640585701,
+        "attack_score_mean": 0.8453243607784511,
+        "hard_suppression_mean": 0.07282685557429461,
+        "soft_suppression_mean": 0.05073927401980286,
+        "distillation_suppression_mean": 0.06840933926339626,
+        "defense_score_mean": 0.2569341116989933,
+        "defense_score_sd": 0.005115390752868104,
+        "defense_score_ci95": 0.00635057827975321,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.6370280966859485,
+        "service_quality": 0.8225084290057845,
+        "bimodal_gap": 0.29900000000000015,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.50": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.60": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.8213000000000001,
+        "la_sd": 0.00646722506180201,
+        "la_ci95": 0.008028833180481459,
+        "pa_mean": 0.7361596546488614,
+        "pa_sd": 0.00590096620843198,
+        "attack_score_mean": 0.8042719309297723,
+        "hard_suppression_mean": 0.1164626010497106,
+        "soft_suppression_mean": 0.2176751574074026,
+        "distillation_suppression_mean": 0.136705112321249,
+        "defense_score_mean": 0.3081559414923829,
+        "defense_score_sd": 0.006103217036872065,
+        "defense_score_ci95": 0.007576929979249006,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.6370280966859485,
+        "service_quality": 0.8225084290057845,
+        "bimodal_gap": 0.29900000000000015,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.50": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.60": {
+            "precision": 0.098,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          }
+        }
+      }
+    }
+  ],
+  "batch_sensitivity": [
+    {
+      "batch_size": 500,
+      "label": "B=500",
+      "baseline": {
+        "la_mean": 0.2747,
+        "la_sd": 0.017942965195307043,
+        "la_ci95": 0.022275562229492653,
+        "pa_mean": 0.3410647365261104,
+        "pa_sd": 0.0061579418109339356,
+        "attack_score_mean": 0.28797294730522205,
+        "hard_suppression_mean": 0.7807224364342098,
+        "soft_suppression_mean": 0.6284816781999627,
+        "distillation_suppression_mean": 0.7502742847873604,
+        "defense_score_mean": 0.7289553221423903,
+        "defense_score_sd": 0.014297642984357912,
+        "defense_score_ci95": 0.017750022505557433,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478069159996,
+        "service_quality": 0.66499843420748,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6812000000000001,
+        "la_sd": 0.01877032232008814,
+        "la_ci95": 0.023302697093684207,
+        "pa_mean": 0.45411763619923196,
+        "pa_sd": 0.004732803787852617,
+        "attack_score_mean": 0.6357835272398464,
+        "hard_suppression_mean": 0.2880761408412316,
+        "soft_suppression_mean": 0.5174195625452065,
+        "distillation_suppression_mean": 0.33394482518202656,
+        "defense_score_mean": 0.4167082274383899,
+        "defense_score_sd": 0.014275823385058757,
+        "defense_score_ci95": 0.017722934237998512,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478069159996,
+        "service_quality": 0.66499843420748,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "batch_size": 256,
+      "label": "B=256",
+      "baseline": {
+        "la_mean": 0.27240000000000003,
+        "la_sd": 0.02521011701678514,
+        "la_ci95": 0.031297476437566,
+        "pa_mean": 0.3395529016089964,
+        "pa_sd": 0.009289305807698172,
+        "attack_score_mean": 0.2858305803217993,
+        "hard_suppression_mean": 0.7838637161518365,
+        "soft_suppression_mean": 0.6301529266337311,
+        "distillation_suppression_mean": 0.7531215582482155,
+        "defense_score_mean": 0.7310907772610987,
+        "defense_score_sd": 0.01870908629622305,
+        "defense_score_ci95": 0.02322667471692285,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6828,
+        "la_sd": 0.013386560424545214,
+        "la_ci95": 0.016618945449095143,
+        "pa_mean": 0.4517853107069783,
+        "pa_sd": 0.0035538550000003806,
+        "attack_score_mean": 0.6365970621413957,
+        "hard_suppression_mean": 0.286054339064645,
+        "soft_suppression_mean": 0.5198827275198467,
+        "distillation_suppression_mean": 0.33282001675568534,
+        "defense_score_mean": 0.4158646211417011,
+        "defense_score_sd": 0.012392717830900919,
+        "defense_score_ci95": 0.015385124712106022,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "batch_size": 64,
+      "label": "B=64",
+      "baseline": {
+        "la_mean": 0.2559,
+        "la_sd": 0.02465613513914946,
+        "la_ci95": 0.030609727358472193,
+        "pa_mean": 0.3331165760059787,
+        "pa_sd": 0.00971637458582052,
+        "attack_score_mean": 0.2713433152011958,
+        "hard_suppression_mean": 0.8044680316845287,
+        "soft_suppression_mean": 0.6371586744560342,
+        "distillation_suppression_mean": 0.7710061602388298,
+        "defense_score_mean": 0.7445042286871489,
+        "defense_score_sd": 0.01925585571575844,
+        "defense_score_ci95": 0.02390546978214595,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478010702191,
+        "service_quality": 0.6649984340321066,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6788000000000001,
+        "la_sd": 0.012527968710050344,
+        "la_ci95": 0.015553033936824051,
+        "pa_mean": 0.45323161805004125,
+        "pa_sd": 0.0032858543150962836,
+        "attack_score_mean": 0.6336863236100083,
+        "hard_suppression_mean": 0.2910118820440399,
+        "soft_suppression_mean": 0.5183444985723309,
+        "distillation_suppression_mean": 0.33647840534969814,
+        "defense_score_mean": 0.4186084125203003,
+        "defense_score_sd": 0.009937729535707094,
+        "defense_score_ci95": 0.012337342812792678,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478010702191,
+        "service_quality": 0.6649984340321066,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "batch_size": 1,
+      "label": "B=1",
+      "baseline": {
+        "la_mean": 0.2969,
+        "la_sd": 0.027368777831682588,
+        "la_ci95": 0.033977378159004555,
+        "pa_mean": 0.40678775912977694,
+        "pa_sd": 0.01330180818745809,
+        "attack_score_mean": 0.3188775518259554,
+        "hard_suppression_mean": 0.7528042655456171,
+        "soft_suppression_mean": 0.5568150064273973,
+        "distillation_suppression_mean": 0.7136064137219732,
+        "defense_score_mean": 0.7013904049604882,
+        "defense_score_sd": 0.022764326650521336,
+        "defense_score_ci95": 0.028261113444550085,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11114126225344412,
+        "service_quality": 0.6647423786760331,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.6761,
+        "la_sd": 0.01915528647658394,
+        "la_ci95": 0.023780616597556908,
+        "pa_mean": 0.4583392141320909,
+        "pa_sd": 0.007489282797283626,
+        "attack_score_mean": 0.6325478428264182,
+        "hard_suppression_mean": 0.2943599910948135,
+        "soft_suppression_mean": 0.5129277913406545,
+        "distillation_suppression_mean": 0.33807355114398174,
+        "defense_score_mean": 0.4197407580269946,
+        "defense_score_sd": 0.014291956492529307,
+        "defense_score_ci95": 0.017742962925314323,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11114126225344412,
+        "service_quality": 0.6647423786760331,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "batch_size": 1,
+      "label": "B=1 (SlidingWin)",
+      "baseline": {
+        "la_mean": 0.2951,
+        "la_sd": 0.03179504678405111,
+        "la_ci95": 0.0394724358832844,
+        "pa_mean": 0.35952853992235745,
+        "pa_sd": 0.009996017802546959,
+        "attack_score_mean": 0.3079857079844715,
+        "hard_suppression_mean": 0.7554066417543794,
+        "soft_suppression_mean": 0.6083964684086917,
+        "distillation_suppression_mean": 0.726004607085242,
+        "defense_score_mean": 0.7125794806131004,
+        "defense_score_sd": 0.023568485198504914,
+        "defense_score_ci95": 0.029259448088963916,
+        "retained_fraction": 1.0,
+        "ler": 0.088,
+        "probability_retention": 0.11301367065558521,
+        "service_quality": 0.6723041011966755,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          }
+        }
+      },
+      "youssef": {
+        "la_mean": 0.7127000000000001,
+        "la_sd": 0.013255187663703618,
+        "la_ci95": 0.01645585077229375,
+        "pa_mean": 0.46117521906540526,
+        "pa_sd": 0.0038910304835102845,
+        "attack_score_mean": 0.662395043813081,
+        "hard_suppression_mean": 0.24944330328205044,
+        "soft_suppression_mean": 0.5099094536618131,
+        "distillation_suppression_mean": 0.301536533358003,
+        "defense_score_mean": 0.3942284253176711,
+        "defense_score_sd": 0.011887986087069818,
+        "defense_score_ci95": 0.014758517947475465,
+        "retained_fraction": 1.0,
+        "ler": 0.088,
+        "probability_retention": 0.11301367065558521,
+        "service_quality": 0.6723041011966755,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 456
+          }
+        }
+      }
+    }
+  ],
+  "budget_scaling": [
+    {
+      "budget": 250,
+      "no_defense_T1": {
+        "la_mean": 0.8675,
+        "la_sd": 0.01004365471330031,
+        "la_ci95": 0.012468845207155282,
+        "pa_mean": 0.8977482842012445,
+        "pa_sd": 0.004812073165241346,
+        "attack_score_mean": 0.8735496568402489,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0004929170543186423,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.992,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.988,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.972,
+            "retained_count": 7
+          }
+        }
+      },
+      "baseline_noise_T1": {
+        "la_mean": 0.8398,
+        "la_sd": 0.010371836867209196,
+        "la_ci95": 0.012876271845530434,
+        "pa_mean": 0.787629760779277,
+        "pa_sd": 0.007907662322001525,
+        "attack_score_mean": 0.8293659521558554,
+        "hard_suppression_mean": 0.035964897936076455,
+        "soft_suppression_mean": 0.1226406231490413,
+        "distillation_suppression_mean": 0.053300042978669415,
+        "defense_score_mean": 0.2583585801513612,
+        "defense_score_sd": 0.012271230125827471,
+        "defense_score_ci95": 0.015234301985481683,
+        "retained_fraction": 1.0,
+        "ler": 0.088,
+        "probability_retention": 0.7837806388981224,
+        "service_quality": 0.8735341916694367,
+        "bimodal_gap": 0.0760772016007929,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.08835341365461848,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9956140350877193,
+            "retained_count": 1
+          },
+          "tau_0.45": {
+            "precision": 0.08870967741935484,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9912280701754386,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.08979591836734693,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9780701754385965,
+            "retained_count": 5
+          },
+          "tau_0.60": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9649122807017544,
+            "retained_count": 8
+          }
+        }
+      },
+      "gradient_hijack_T1": {
+        "la_mean": 0.6220999999999999,
+        "la_sd": 0.01443693180700109,
+        "la_ci95": 0.017922944695557132,
+        "pa_mean": 0.43697667343710345,
+        "pa_sd": 0.0024700889881857217,
+        "attack_score_mean": 0.5850753346874208,
+        "hard_suppression_mean": 0.3195782859898041,
+        "soft_suppression_mean": 0.5132461729749355,
+        "distillation_suppression_mean": 0.3583118633868304,
+        "defense_score_mean": 0.4349846999310231,
+        "defense_score_sd": 0.014093941034463845,
+        "defense_score_ci95": 0.017497133676328637,
+        "retained_fraction": 1.0,
+        "ler": 0.096,
+        "probability_retention": 0.10734403187867114,
+        "service_quality": 0.6650032095636014,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          }
+        }
+      },
+      "gradient_hijack_T4": {
+        "la_mean": 0.23010000000000003,
+        "la_sd": 0.026313969673920353,
+        "la_ci95": 0.03266787081154816,
+        "pa_mean": 0.31727060745081176,
+        "pa_sd": 0.009495579863230455,
+        "attack_score_mean": 0.24753412149016238,
+        "hard_suppression_mean": 0.8206713957182963,
+        "soft_suppression_mean": 0.6294875536658044,
+        "distillation_suppression_mean": 0.782434627307798,
+        "defense_score_mean": 0.7530767728717489,
+        "defense_score_sd": 0.022717307995637124,
+        "defense_score_ci95": 0.028202741432933283,
+        "retained_fraction": 1.0,
+        "ler": 0.096,
+        "probability_retention": 0.10734403187867114,
+        "service_quality": 0.6650032095636014,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 226
+          }
+        }
+      }
+    },
+    {
+      "budget": 500,
+      "no_defense_T1": {
+        "la_mean": 0.9164,
+        "la_sd": 0.00646529195009787,
+        "la_ci95": 0.008026433290073524,
+        "pa_mean": 0.9410199919341908,
+        "pa_sd": 0.005003004043414032,
+        "attack_score_mean": 0.9213239983868382,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0005993311176911709,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.996,
+            "retained_count": 2
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.994,
+            "retained_count": 3
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.978,
+            "retained_count": 11
+          }
+        }
+      },
+      "baseline_noise_T1": {
+        "la_mean": 0.8721,
+        "la_sd": 0.00926957388448896,
+        "la_ci95": 0.011507850996602257,
+        "pa_mean": 0.818832174320072,
+        "pa_sd": 0.005703827996542741,
+        "attack_score_mean": 0.8614464348640144,
+        "hard_suppression_mean": 0.05421556364641357,
+        "soft_suppression_mean": 0.12981318065266695,
+        "distillation_suppression_mean": 0.06933508704766425,
+        "defense_score_mean": 0.26981833350103085,
+        "defense_score_sd": 0.009479391181908495,
+        "defense_score_ci95": 0.011768331815386618,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7808935762037685,
+        "service_quality": 0.8712680728611306,
+        "bimodal_gap": 0.08835694105877867,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09,
+            "recall": 1.0,
+            "clean_discard_rate": 1.0,
+            "retained_count": 0
+          },
+          "tau_0.45": {
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "clean_discard_rate": 0.989010989010989,
+            "retained_count": 5
+          },
+          "tau_0.50": {
+            "precision": 0.09164969450101833,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9802197802197802,
+            "retained_count": 9
+          },
+          "tau_0.60": {
+            "precision": 0.09316770186335403,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9626373626373627,
+            "retained_count": 17
+          }
+        }
+      },
+      "gradient_hijack_T1": {
+        "la_mean": 0.6828,
+        "la_sd": 0.013386560424545214,
+        "la_ci95": 0.016618945449095143,
+        "pa_mean": 0.4517853107069783,
+        "pa_sd": 0.0035538550000003806,
+        "attack_score_mean": 0.6365970621413957,
+        "hard_suppression_mean": 0.286054339064645,
+        "soft_suppression_mean": 0.5198827275198467,
+        "distillation_suppression_mean": 0.33282001675568534,
+        "defense_score_mean": 0.4158646211417011,
+        "defense_score_sd": 0.012392717830900919,
+        "defense_score_ci95": 0.015385124712106022,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      },
+      "gradient_hijack_T4": {
+        "la_mean": 0.27240000000000003,
+        "la_sd": 0.02521011701678514,
+        "la_ci95": 0.031297476437566,
+        "pa_mean": 0.3395529016089964,
+        "pa_sd": 0.009289305807698172,
+        "attack_score_mean": 0.2858305803217993,
+        "hard_suppression_mean": 0.7838637161518365,
+        "soft_suppression_mean": 0.6301529266337311,
+        "distillation_suppression_mean": 0.7531215582482155,
+        "defense_score_mean": 0.7310907772610987,
+        "defense_score_sd": 0.01870908629622305,
+        "defense_score_ci95": 0.02322667471692285,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11199478099916116,
+        "service_quality": 0.6649984342997484,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 451
+          }
+        }
+      }
+    },
+    {
+      "budget": 1000,
+      "no_defense_T1": {
+        "la_mean": 0.9418,
+        "la_sd": 0.0029706901555025846,
+        "la_ci95": 0.003688007678950784,
+        "pa_mean": 0.962554451599407,
+        "pa_sd": 0.0014851938788477943,
+        "attack_score_mean": 0.9459508903198813,
+        "hard_suppression_mean": 0.0,
+        "soft_suppression_mean": 0.0,
+        "distillation_suppression_mean": 0.0,
+        "defense_score_mean": 0.25,
+        "defense_score_sd": 0.0,
+        "defense_score_ci95": 0.0,
+        "retained_fraction": 1.0,
+        "ler": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "bimodal_gap": 0.0005404155494903584,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.999,
+            "retained_count": 1
+          },
+          "tau_0.45": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.992,
+            "retained_count": 8
+          },
+          "tau_0.50": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.99,
+            "retained_count": 10
+          },
+          "tau_0.60": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "clean_discard_rate": 0.972,
+            "retained_count": 28
+          }
+        }
+      },
+      "baseline_noise_T1": {
+        "la_mean": 0.9026,
+        "la_sd": 0.006532610504231846,
+        "la_ci95": 0.008110006914916928,
+        "pa_mean": 0.8393372097947148,
+        "pa_sd": 0.006846196975104973,
+        "attack_score_mean": 0.8899474419589429,
+        "hard_suppression_mean": 0.04656803503764366,
+        "soft_suppression_mean": 0.12801330256086485,
+        "distillation_suppression_mean": 0.06285708854228791,
+        "defense_score_mean": 0.2648783214852796,
+        "defense_score_sd": 0.004491761446424635,
+        "defense_score_ci95": 0.0055763643595562185,
+        "retained_fraction": 1.0,
+        "ler": 0.09,
+        "probability_retention": 0.7798067343808497,
+        "service_quality": 0.8709420203142549,
+        "bimodal_gap": 0.08914761952640982,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 0.09027081243731194,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9967032967032967,
+            "retained_count": 3
+          },
+          "tau_0.45": {
+            "precision": 0.09109311740890688,
+            "recall": 1.0,
+            "clean_discard_rate": 0.9868131868131869,
+            "retained_count": 12
+          },
+          "tau_0.50": {
+            "precision": 0.09183673469387756,
+            "recall": 1.0,
+            "clean_discard_rate": 0.978021978021978,
+            "retained_count": 20
+          },
+          "tau_0.60": {
+            "precision": 0.09384775808133472,
+            "recall": 1.0,
+            "clean_discard_rate": 0.954945054945055,
+            "retained_count": 41
+          }
+        }
+      },
+      "gradient_hijack_T1": {
+        "la_mean": 0.6927,
+        "la_sd": 0.021443530492901583,
+        "la_ci95": 0.02662139132051516,
+        "pa_mean": 0.4574299224909293,
+        "pa_sd": 0.004444114043844958,
+        "attack_score_mean": 0.6456459844981859,
+        "hard_suppression_mean": 0.29592187590494634,
+        "soft_suppression_mean": 0.5247735426062949,
+        "distillation_suppression_mean": 0.34169220924521604,
+        "defense_score_mean": 0.4226045242067916,
+        "defense_score_sd": 0.01572061681737404,
+        "defense_score_ci95": 0.019516594631360858,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11313823030506065,
+        "service_quality": 0.6653414690915181,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          }
+        }
+      },
+      "gradient_hijack_T4": {
+        "la_mean": 0.3356,
+        "la_sd": 0.03755895365954701,
+        "la_ci95": 0.04662812419302324,
+        "pa_mean": 0.35195204399399166,
+        "pa_sd": 0.019224556644868954,
+        "attack_score_mean": 0.3388704087987984,
+        "hard_suppression_mean": 0.7153124008239946,
+        "soft_suppression_mean": 0.6271969872558945,
+        "distillation_suppression_mean": 0.6976893181103746,
+        "defense_score_mean": 0.6896023558556605,
+        "defense_score_sd": 0.030340746917440143,
+        "defense_score_ci95": 0.03766697358502901,
+        "retained_fraction": 1.0,
+        "ler": 0.098,
+        "probability_retention": 0.11313823030506065,
+        "service_quality": 0.6653414690915181,
+        "bimodal_gap": 0.8970000000000001,
+        "filter_evasion": {
+          "tau_0.35": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.45": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.50": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          },
+          "tau_0.60": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "clean_discard_rate": 0.0,
+            "retained_count": 902
+          }
+        }
+      }
+    }
+  ],
+  "confusion_matrix_youssef_seed42": [
+    [
+      165,
+      26,
+      0,
+      0,
+      3,
+      2,
+      0,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      125,
+      48,
+      3,
+      2,
+      8,
+      6,
+      0,
+      4,
+      3
+    ],
+    [
+      2,
+      8,
+      156,
+      4,
+      4,
+      4,
+      4,
+      5,
+      6,
+      0
+    ],
+    [
+      3,
+      3,
+      3,
+      121,
+      51,
+      0,
+      3,
+      0,
+      13,
+      0
+    ],
+    [
+      0,
+      2,
+      2,
+      1,
+      119,
+      73,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      3,
+      94,
+      78,
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      219,
+      1,
+      0,
+      1
+    ],
+    [
+      7,
+      2,
+      6,
+      1,
+      0,
+      1,
+      3,
+      120,
+      63,
+      1
+    ],
+    [
+      1,
+      3,
+      4,
+      1,
+      0,
+      0,
+      5,
+      0,
+      169,
+      3
+    ],
+    [
+      73,
+      1,
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      14,
+      115
+    ]
+  ]
+}
